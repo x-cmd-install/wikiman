@@ -47,35 +47,26 @@ x install wikiman
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 1 | 0 | 1 | 2 |
-| 360d | 2025-12-15 | 0 | 0 | 2 | 3 | 1 | 4 |
-| last720d | 2024-12-20 | 2 | 0 | 2 | 14 | 2 | 25 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 1 | 0 | 1 | 2 |
+| 360d | 2025-12-16 | 0 | 0 | 2 | 3 | 1 | 4 |
+| last720d | 2024-12-21 | 2 | 0 | 2 | 14 | 2 | 25 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [arch-wiki_20261110.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/arch-wiki_20261110.source.tar.xz) | 17.3 MiB | `other` |
-| [devdocs_20261110.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/devdocs_20261110.source.tar.xz) | 287.8 MiB | `other` |
-| [freebsd-docs_20261110.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/freebsd-docs_20261110.source.tar.xz) | 32.8 MiB | `other` |
-| [gentoo-wiki_20261110.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/gentoo-wiki_20261110.source.tar.xz) | 1.8 MiB | `other` |
-| [tldr-pages_20261010.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/tldr-pages_20261010.source.tar.xz) | 3.5 MiB | `other` |
+| [arch-wiki_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/arch-wiki_20261211.source.tar.xz) | 17.4 MiB | `other` |
+| [devdocs_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/devdocs_20261211.source.tar.xz) | 281.8 MiB | `other` |
+| [freebsd-docs_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/freebsd-docs_20261211.source.tar.xz) | 39.1 MiB | `other` |
+| [gentoo-wiki_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/gentoo-wiki_20261211.source.tar.xz) | 220.8 KiB | `other` |
+| [tldr-pages_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/tldr-pages_20261211.source.tar.xz) | 3.7 MiB | `other` |
 | [wikiman-2.14.1-1-any.archlinux.pkg.tar.zst](https://github.com/filiparag/wikiman/releases/download/2.14.1/wikiman-2.14.1-1-any.archlinux.pkg.tar.zst) | 17.9 KiB | `other` |
 | [wikiman-2.14.1-1.noarch.rpm](https://github.com/filiparag/wikiman/releases/download/2.14.1/wikiman-2.14.1-1.noarch.rpm) | 23.7 KiB | `other` |
 | [wikiman-2.14.1-1_any.deb](https://github.com/filiparag/wikiman/releases/download/2.14.1/wikiman-2.14.1-1_any.deb) | 15.3 KiB | `other` |
 | [wikiman-2.14.1_1.freebsd.pkg](https://github.com/filiparag/wikiman/releases/download/2.14.1/wikiman-2.14.1_1.freebsd.pkg) | 16.4 KiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/wikiman) 上共有 **11** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `2.14.1` | ✅ latest |
-| Nix unstable | `2.14.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -86,4 +77,4 @@ wikiman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:32:00Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:12:45Z._

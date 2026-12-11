@@ -47,35 +47,26 @@ Total: **2,442** lines of code across **22** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 1 | 0 | 1 | 2 |
-| 360d | 2025-12-15 | 0 | 0 | 2 | 3 | 1 | 4 |
-| last720d | 2024-12-20 | 2 | 0 | 2 | 14 | 2 | 25 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 1 | 0 | 1 | 2 |
+| 360d | 2025-12-16 | 0 | 0 | 2 | 3 | 1 | 4 |
+| last720d | 2024-12-21 | 2 | 0 | 2 | 14 | 2 | 25 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [arch-wiki_20261110.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/arch-wiki_20261110.source.tar.xz) | 17.3 MiB | `other` |
-| [devdocs_20261110.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/devdocs_20261110.source.tar.xz) | 287.8 MiB | `other` |
-| [freebsd-docs_20261110.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/freebsd-docs_20261110.source.tar.xz) | 32.8 MiB | `other` |
-| [gentoo-wiki_20261110.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/gentoo-wiki_20261110.source.tar.xz) | 1.8 MiB | `other` |
-| [tldr-pages_20261010.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/tldr-pages_20261010.source.tar.xz) | 3.5 MiB | `other` |
+| [arch-wiki_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/arch-wiki_20261211.source.tar.xz) | 17.4 MiB | `other` |
+| [devdocs_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/devdocs_20261211.source.tar.xz) | 281.8 MiB | `other` |
+| [freebsd-docs_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/freebsd-docs_20261211.source.tar.xz) | 39.1 MiB | `other` |
+| [gentoo-wiki_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/gentoo-wiki_20261211.source.tar.xz) | 220.8 KiB | `other` |
+| [tldr-pages_20261211.source.tar.xz](https://github.com/filiparag/wikiman/releases/download/2.14.1/tldr-pages_20261211.source.tar.xz) | 3.7 MiB | `other` |
 | [wikiman-2.14.1-1-any.archlinux.pkg.tar.zst](https://github.com/filiparag/wikiman/releases/download/2.14.1/wikiman-2.14.1-1-any.archlinux.pkg.tar.zst) | 17.9 KiB | `other` |
 | [wikiman-2.14.1-1.noarch.rpm](https://github.com/filiparag/wikiman/releases/download/2.14.1/wikiman-2.14.1-1.noarch.rpm) | 23.7 KiB | `other` |
 | [wikiman-2.14.1-1_any.deb](https://github.com/filiparag/wikiman/releases/download/2.14.1/wikiman-2.14.1-1_any.deb) | 15.3 KiB | `other` |
 | [wikiman-2.14.1_1.freebsd.pkg](https://github.com/filiparag/wikiman/releases/download/2.14.1/wikiman-2.14.1_1.freebsd.pkg) | 16.4 KiB | `other` |
-
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/wikiman). **10** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.14.1` | ✅ latest |
-| Nix unstable | `2.14.1` | ✅ latest |
 
 ## Improve this data
 
@@ -86,4 +77,4 @@ Install metadata for wikiman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:31:59Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:12:45Z._
