@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 18262096,
       "digest": "sha256:8c04ebed16c72d4865bda51e19f448ef861b00acafb2f06335bbd69ef588934d",
-      "download_count": 22,
+      "download_count": 26,
       "created_at": "2026-12-11T06:00:29Z",
       "updated_at": "2026-12-11T06:00:30Z",
       "browser_download_url": "https://github.com/filiparag/wikiman/releases/download/2.14.1/arch-wiki_20261211.source.tar.xz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 295522044,
       "digest": "sha256:8d62b4f9401a24cce977cd1d46537b1fe9d722b68441cef727fd6762ca8f9a93",
-      "download_count": 14,
+      "download_count": 17,
       "created_at": "2026-12-11T06:00:29Z",
       "updated_at": "2026-12-11T06:00:40Z",
       "browser_download_url": "https://github.com/filiparag/wikiman/releases/download/2.14.1/devdocs_20261211.source.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 226132,
       "digest": "sha256:c22b85c8468222602408e858bbed4fae16027a2cf46aad4ac75106f6f12a5691",
-      "download_count": 18,
+      "download_count": 23,
       "created_at": "2026-12-11T06:00:29Z",
       "updated_at": "2026-12-11T06:00:29Z",
       "browser_download_url": "https://github.com/filiparag/wikiman/releases/download/2.14.1/gentoo-wiki_20261211.source.tar.xz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3886180,
       "digest": "sha256:c4e870db533ad11eaacf0e32cc918177b9fe8026349fbcbdc67248735ea686d7",
-      "download_count": 16,
+      "download_count": 20,
       "created_at": "2026-12-11T06:00:29Z",
       "updated_at": "2026-12-11T06:00:29Z",
       "browser_download_url": "https://github.com/filiparag/wikiman/releases/download/2.14.1/tldr-pages_20261211.source.tar.xz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 24265,
       "digest": null,
-      "download_count": 398,
+      "download_count": 399,
       "created_at": "2025-05-14T17:11:23Z",
       "updated_at": "2025-05-14T17:11:23Z",
       "browser_download_url": "https://github.com/filiparag/wikiman/releases/download/2.14.1/wikiman-2.14.1-1.noarch.rpm"
