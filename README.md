@@ -37,7 +37,7 @@ Total: **2,442** lines of code across **22** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,045 · **Forks**: 27 · **Open issues**: 38 · **Contributors**: 9
+- **Stars**: 1,046 · **Forks**: 27 · **Open issues**: 38 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **2,442** lines of code across **22** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 1 | 0 | 1 | 2 |
-| 360d | 2025-12-30 | 0 | 0 | 2 | 3 | 1 | 4 |
-| last720d | 2025-01-04 | 2 | 0 | 2 | 14 | 2 | 25 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-29 | 0 | 0 | 1 | 0 | 1 | 2 |
+| 360d | 2025-12-31 | 0 | 0 | 2 | 3 | 1 | 4 |
+| last720d | 2025-01-05 | 2 | 0 | 2 | 14 | 2 | 25 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for wikiman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:52:19Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:43:55Z._
